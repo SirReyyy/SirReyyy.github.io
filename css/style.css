@@ -331,3 +331,8 @@ html[data-theme="luna"] .spotlight-carousel-controls > button:is(:hover, :focus-
     flex: 0 0 92px;
     padding: 8px;
 }
+
+/* Align game description text to both card edges. */
+.card .description {
+    text-align: justify;
+}

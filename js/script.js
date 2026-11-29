@@ -167,6 +167,18 @@ const godotGameData = {
 };
 
 const phaserGameData = {
+  "ph-alien": {
+    title: "Illegaliens",
+    tags: "2D | Arcade | Slots | Web",
+    thumbnail: "img/thumbnails/PH-Alien.png",
+    description: "Maximum Security has been breached! Join the frontlines of intergalactic border patrol and help the Warden face a gang of escaped aliens in this outrageous planet.<br>Illegaliens is a 3x3 slot game featuring wild triggers, owned by Dijoker.",
+    screenshots: [
+      "img/screenshots/ph/ph-alien-1.png",
+      "img/screenshots/ph/ph-alien-2.png",
+  "img/screenshots/ph/ph-alien-3.png"
+    ],
+    link: "https://dijoker.com/games/00310126"
+  },
   "ph-fortune": {
     title: "Book of Fortune",
     tags: "2D | Arcade | Slots | Web",
@@ -893,5 +905,6 @@ themeToggle.addEventListener("click", () => {
 
 function themedThumbnail(source) {
   if (source !== FALLBACK_THUMBNAIL && source !== "img/thumbnails/no-thumbnail-luna.png") return source;
-  return document.documentElement.dataset.theme === "luna" ? "img/thumbnails/no-thumbnail-luna.png" : FALLBACK_THUMBNAIL;
+  return document.documentElement.dataset.theme === "sol" ? "img/thumbnails/no-thumbnail-luna.png" : FALLBACK_THUMBNAIL;
 }
+
