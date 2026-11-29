@@ -18,14 +18,14 @@ function resetPagePosition() {
 window.addEventListener("pageshow", resetPagePosition);
 
 const featuredGames = [
+    "gd-dicey",
     "gd-2dplatformer",
+    "gd-penguinrun",
     "unity-multiplayer",
     "unity-tictac",
     "unity-pocket",
-    "gd-penguinrun",
-    "uefn-elevator",
     "unity-bounceandspin",
-    "uefn-hotel"
+    "uefn-elevator"
 ];
 
 const unityGameData = {
@@ -140,6 +140,18 @@ const unityGameData = {
 };
 
 const godotGameData = {
+  "gd-dicey": {
+    title: "Dicey Grid",
+    tags: "3D | Arcade | Casual | Puzzle",
+    thumbnail: "img/thumbnails/GD-Dicey.png",
+    description: "Roll seven dice, set the blockers, and fit the puzzle pieces into the remaining spaces. Heavily inspired by The Genius Square, Dicey Grid is a grid-based puzzle game that challenges you to fill the board without gaps or overlaps.",
+    screenshots: [
+      "img/screenshots/gd/gd-dicey-1.png",
+      "img/screenshots/gd/gd-dicey-2.png",
+      "img/screenshots/gd/gd-dicey-3.png"
+    ],
+    link: "https://sirreyyy.itch.io/dicey-grid"
+  },
   "gd-penguinrun": {
     title: "Penguin Run",
     tags: "2D | Arcade | Casual | Pixel Art",
@@ -907,4 +919,5 @@ function themedThumbnail(source) {
   if (source !== FALLBACK_THUMBNAIL && source !== "img/thumbnails/no-thumbnail-luna.png") return source;
   return document.documentElement.dataset.theme === "sol" ? "img/thumbnails/no-thumbnail-luna.png" : FALLBACK_THUMBNAIL;
 }
+
 
