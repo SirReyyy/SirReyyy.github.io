@@ -18,9 +18,9 @@ function resetPagePosition() {
 window.addEventListener("pageshow", resetPagePosition);
 
 const featuredGames = [
+    "gd-chain",
     "gd-dicey",
     "gd-2dplatformer",
-    "gd-penguinrun",
     "unity-multiplayer",
     "unity-tictac",
     "unity-pocket",
@@ -140,6 +140,18 @@ const unityGameData = {
 };
 
 const godotGameData = {
+  "gd-chain": {
+    title: "Cubic Chain Solitaire",
+    tags: "2D | Arcade | Casual | Puzzle",
+    thumbnail: "img/thumbnails/GD-Chain.png",
+    description: "A solitaire card puzzle with a cubic twist. Work through six stacks of cube-shaped cards, draw from the deck, and make use of the reserve as you build your chain and work toward clearing the board.",
+    screenshots: [
+      "img/screenshots/gd/gd-chain-1.png",
+      "img/screenshots/gd/gd-chain-2.png",
+      "img/screenshots/gd/gd-chain-3.png"
+    ],
+    link: "https://sirreyyy.itch.io/cubic-chain-solitaire"
+  },
   "gd-dicey": {
     title: "Dicey Grid",
     tags: "3D | Arcade | Casual | Puzzle",

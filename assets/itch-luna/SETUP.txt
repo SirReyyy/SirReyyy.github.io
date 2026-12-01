@@ -1,0 +1,20 @@
+﻿LUNA ITCH.IO THEME ASSETS
+
+luna-banner.png — 1920 x 640 (3:1). Profile banner; reusable as a shared developer banner on project pages. At a 960px content width it displays around 960 x 320. These are chosen export sizes, not mandatory itch.io specifications.
+luna-page-background.png — 1920 x 1080. Page background. Center it, use cover/scale-to-fill if available, disable tiling, and use #0e1b30 as the fallback background color. Check the actual editor preview.
+luna-embed-background.png — 1920 x 1080. Embed BG behind itch.io's Run Game button. Designed for 16:9 embeds. Preview other viewport ratios to check cropping; avoid stretching it.
+
+Theme colors:
+BG: #0e1b30
+BG2/content: #122139
+Text/headers: #e6edf9
+Links/buttons: #91baff
+Muted text: #a4b6d0
+Dark button text where configurable: #0e1b30
+
+Official references:
+https://itch.io/docs/creators/design
+https://itch.io/docs/creators/html5
+https://itch.io/post/999124
+
+Prepared locally. No itch.io page settings or website source files were changed.
